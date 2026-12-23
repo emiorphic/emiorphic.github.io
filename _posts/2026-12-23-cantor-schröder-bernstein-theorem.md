@@ -7,8 +7,6 @@ keywords: ""
 math: true
 ---
 
-# Fixed Points on Complete Lattices
-
 > **Theorem 1 (Knaster-Tarski):** Let $$(X, \leqslant)$$ be a complete lattice. If $$\psi : X \to X$$ is order-preserving, then $$\psi$$ has a fixed point.
 
 *Proof.* Define the subset
@@ -27,9 +25,9 @@ To show $$\psi(s) \leqslant s$$, apply the order-preserving map $$\psi$$ to the 
 
 By antisymmetry of $$\leqslant$$, we conclude that $$s = \psi(s)$$.
 
-# The Cantor-Bernstein-Schröder Theorem
 
-> **Theorem: ** Suppose there exist injective functions $$f : A \to B$$ and $$g : B \to A$$. Then there exists a bijection $$h : A \to B$$.
+
+> **Theorem 2 (Cantor-Bernstein-Schröder):** Suppose there exist injective functions $$f : A \to B$$ and $$g : B \to A$$. Then there exists a bijection $$h : A \to B$$.
 
 *Proof.* Let $$X = \mathcal{P}(A)$$ ordered by set inclusion $$\subseteq$$.
 
