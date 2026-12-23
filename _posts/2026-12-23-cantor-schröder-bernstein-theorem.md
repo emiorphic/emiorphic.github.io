@@ -9,11 +9,11 @@ math: true
 
 # Fixed Points on Complete Lattices
 
-> **Theorem 1:** Let $$(X, \le)$$ be a complete lattice. If $$\psi : X \to X$$ is order-preserving, then $$\psi$$ has a fixed point.
+> **Theorem 1:** Let $$(X, \leqslant)$$ be a complete lattice. If $$\psi : X \to X$$ is order-preserving, then $$\psi$$ has a fixed point.
 
-*Proof.* Define $$A := \{a \in X : a \le \psi(a)\}$$. Clearly $$\inf(X) \in A$$, so $$A$$ is nonempty, and therefore $$s := \sup(A)$$ exists.
+*Proof.* Define $$A := \{a \in X : a \leqslant \psi(a)\}$$. Clearly $$\inf(X) \in A$$, so $$A$$ is nonempty, and therefore $$s := \sup(A)$$ exists.
 
-Because $$\psi$$ is order-preserving, we have $$a \le \psi(a) \le \psi(s)$$ for all $$a \in A$$. Thus $$\psi(s)$$ is an upper bound of $$A$$, which gives $$s \le \psi(s)$$. Applying $$\psi$$ once more yields $$\psi(s) \le \psi(\psi(s))$$, so $$\psi(s) \in A$$, and hence $$\psi(s) \le s$$. Antisymmetry gives $$s = \psi(s)$$, completing the proof.
+Because $$\psi$$ is order-preserving, we have $$a \leqslant \psi(a) \leqslant \psi(s)$$ for all $$a \in A$$. Thus $$\psi(s)$$ is an upper bound of $$A$$, which gives $$s \leqslant \psi(s)$$. Applying $$\psi$$ once more yields $$\psi(s) \leqslant \psi(\psi(s))$$, so $$\psi(s) \in A$$, and hence $$\psi(s) \leqslant s$$. Antisymmetry gives $$s = \psi(s)$$, completing the proof.
 
 # The Cantor–Bernstein–Schröder Theorem
 
@@ -50,4 +50,4 @@ We verify that $$h$$ is a bijection:
 - **Injectivity:** Suppose $$h(x) = h(y)$$ for $$x, y \in A$$. If $$x, y \in S$$, then $$f(x) = f(y)$$, so $$x = y$$ by injectivity of $$f$$. If $$x, y \in A \setminus S$$, then $$g^{-1}(x) = g^{-1}(y)$$, so $$x = y$$ by injectivity of $$g$$. Without loss of generality, suppose $$x \in S$$ and $$y \in A \setminus S$$; then $$f(x) = g^{-1}(y) \in B \setminus f[S]$$, contradicting $$f(x) \in f[S]$$.
 - **Surjectivity:** Let $$y \in B$$. If $$y \in f[S]$$, then $$y = f(a)$$ for some $$a \in S$$, so $$h(a) = y$$. If $$y \in B \setminus f[S]$$, let $$a = g(y)$$. Then $$a \in g[B \setminus f[S]] = A \setminus S$$, so $$h(a) = g^{-1}(a) = y$$.
 
-Since $$h$$ is both injective and surjective, it is a bijection, which was to be shown
+Since $$h$$ is both injective and surjective, it is a bijection, which was to be shown.
