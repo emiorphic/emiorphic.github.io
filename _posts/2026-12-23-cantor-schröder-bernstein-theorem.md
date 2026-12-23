@@ -7,9 +7,7 @@ keywords: ""
 math: true
 ---
 
-# Fixed Points on Complete Lattices
-
-> **Theorem 1:** Let $$(X, \leqslant)$$ be a complete lattice. If $$\psi : X \to X$$ is order-preserving, then $$\psi$$ has a fixed point.
+> **Lemma 1:** Let $$(X, \leqslant)$$ be a complete lattice. If $$\psi : X \to X$$ is order-preserving, then $$\psi$$ has a fixed point.
 
 *Proof.* Define $$A := \{a \in X : a \leqslant \psi(a)\}$$. Clearly $$\inf(X) \in A$$, so $$A$$ is nonempty, and therefore $$s := \sup(A)$$ exists.
 
@@ -27,7 +25,7 @@ $$
 \psi(S) = A \setminus g\big[B \setminus f[S]\big].
 $$
 
-Because $$f$$ and $$g$$ preserve inclusion—and taking complements reverses it—composing these operations makes $$\psi$$ order-preserving. By Theorem 1, $$\psi$$ has a fixed point $$S \subseteq A$$ such that
+Because $$f$$ and $$g$$ preserve inclusion (and taking complements reverses it), composing these operations makes $$\psi$$ order-preserving. By Lemma 1, $$\psi$$ has a fixed point $$S \subseteq A$$ such that
 
 $$
 S = \psi(S) = A \setminus g\big[B \setminus f[S]\big].
