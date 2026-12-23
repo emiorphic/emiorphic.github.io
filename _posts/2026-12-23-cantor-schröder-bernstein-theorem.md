@@ -15,7 +15,7 @@ Because $$\psi$$ is order-preserving, we have $$a \leqslant \psi(a) \leqslant \p
 
 # The Cantor–Bernstein–Schröder Theorem
 
-> **Theorem 2:** Suppose there exist injective functions $$f : A \to B$$ and $$g : B \to A$$. Then there exists a bijection $$h : A \to B$$.
+> **Theorem:** Suppose there exist injective functions $$f : A \to B$$ and $$g : B \to A$$. Then there exists a bijection $$h : A \to B$$.
 
 *Proof.* Consider the power set $$X = \mathcal{P}(A)$$ ordered by inclusion $$\subseteq$$. Then $$(X, \subseteq)$$ is a complete lattice with $$\inf(\mathcal{F}) = \bigcap \mathcal{F}$$ and $$\sup(\mathcal{F}) = \bigcup \mathcal{F}$$ for every $$\mathcal{F} \subseteq \mathcal{P}(A)$$.
 
