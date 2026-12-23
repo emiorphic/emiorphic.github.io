@@ -31,7 +31,7 @@ By antisymmetry of $$\leqslant$$, we conclude that $$s = \psi(s)$$.
 
 *Proof.* Let $$X = \mathcal{P}(A)$$ ordered by set inclusion $$\subseteq$$.
 
-For any $$\mathcal{F} \subseteq \mathcal{P}(A)$$, let $$\bigcup \mathcal{F}$$ and $$\bigcap \mathcal{F}$$ denote the union and intersection of its members, with $$\bigcup \emptyset = \emptyset$$ and $$\bigcap \emptyset = A$$.
+For any $$\mathcal{F} \subseteq \mathcal{P}(A)$$, let $$\bigcup \mathcal{F}$$ and $$\bigcap \mathcal{F}$$ denote the union and intersection of its members. Note that $$\bigcup \emptyset = \emptyset$$ and $$\bigcap \emptyset = A$$.
 
 Every $$S \in \mathcal{F}$$ satisfies $$S \subseteq \bigcup \mathcal{F}$$, so $$\bigcup \mathcal{F}$$ is an upper bound of $$\mathcal{F}$$. If $$U$$ is any other upper bound of $$\mathcal{F}$$, then every $$S \in \mathcal{F}$$ satisfies $$S \subseteq U$$, so $$\bigcup \mathcal{F} \subseteq U$$; thus $$\sup(\mathcal{F}) = \bigcup \mathcal{F}$$.
 
