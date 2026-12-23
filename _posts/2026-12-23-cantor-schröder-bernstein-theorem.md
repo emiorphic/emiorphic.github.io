@@ -7,6 +7,8 @@ keywords: ""
 math: true
 ---
 
+The following lemma is nothing more than the weaker version of Tarski's Fixed Point Theorem.
+
 > **Lemma 1:** Let $$(X, \leqslant)$$ be a complete lattice. If $$\psi : X \to X$$ is order-preserving, then $$\psi$$ has a fixed point.
 
 *Proof.* Define $$A := \{a \in X : a \leqslant \psi(a)\}$$. Clearly $$\inf(X) \in A$$, so $$A$$ is nonempty, and therefore $$s := \sup(A)$$ exists.
