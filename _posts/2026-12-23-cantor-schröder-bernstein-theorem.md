@@ -50,4 +50,4 @@ We verify that $$h$$ is a bijection:
 - **Injectivity:** Suppose $$h(x) = h(y)$$ for $$x, y \in A$$. If $$x, y \in S$$, then $$f(x) = f(y)$$, so $$x = y$$ by injectivity of $$f$$. If $$x, y \in A \setminus S$$, then $$g^{-1}(x) = g^{-1}(y)$$, so $$x = y$$ by injectivity of $$g$$. Without loss of generality, suppose $$x \in S$$ and $$y \in A \setminus S$$; then $$f(x) = g^{-1}(y) \in B \setminus f[S]$$, contradicting $$f(x) \in f[S]$$.
 - **Surjectivity:** Let $$y \in B$$. If $$y \in f[S]$$, then $$y = f(a)$$ for some $$a \in S$$, so $$h(a) = y$$. If $$y \in B \setminus f[S]$$, let $$a = g(y)$$. Then $$a \in g[B \setminus f[S]] = A \setminus S$$, so $$h(a) = g^{-1}(a) = y$$.
 
-Since $$h$$ is both injective and surjective, it is a bijection.
+Since $$h$$ is both injective and surjective, it is a bijection, which was to be shown
