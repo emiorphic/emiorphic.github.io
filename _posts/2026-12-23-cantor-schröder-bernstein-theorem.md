@@ -27,7 +27,7 @@ By antisymmetry of $$\leqslant$$, we conclude that $$s = \psi(s)$$.
 
 
 
-> **Theorem 2 (Cantor-Bernstein-Schröder):** Suppose there exist injective functions $$f : A \to B$$ and $$g : B \to A$$. Then there exists a bijection $$h : A \to B$$.
+> **Theorem 2 (Cantor-Schröder-Bernstein):** Suppose there exist injective functions $$f : A \to B$$ and $$g : B \to A$$. Then there exists a bijection $$h : A \to B$$.
 
 *Proof.* Let $$X = \mathcal{P}(A)$$ ordered by set inclusion $$\subseteq$$.
 
